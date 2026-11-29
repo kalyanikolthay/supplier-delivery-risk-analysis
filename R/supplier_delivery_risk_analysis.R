@@ -10,8 +10,8 @@
 #
 # How to run:
 # 1. Run this script from the root of the repository
-# 2. By default it uses the synthetic data in sample_data/. The
-#    original company data is confidential and is not included.
+# 2. Place the two input files in data/. The original company data
+#    is confidential and is not included in this repository.
 # 3. Results are written to outputs/supplier_delay_summary.xlsx
 # ============================================================
 
@@ -22,7 +22,7 @@ library(flextable)
 library(openxlsx)
 
 # ---- CONFIG ----
-DATA_DIR         <- "sample_data"  # folder containing the two input files
+DATA_DIR         <- "data"  # folder containing the two input files
 OUTPUT_DIR       <- "outputs"
 MIN_ORDERS       <- 3   # minimum orders for a supplier to be included in reliability stats
 SEVERE_THRESHOLD <- 20  # days late considered a "severe" delay
