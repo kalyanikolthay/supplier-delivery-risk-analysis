@@ -21,7 +21,7 @@ The analysis used six months of order and delivery records (1 January to 30 June
 | Order deliveries | Supplier number, order number, order date, delivery date |
 | Supplier master | Supplier number, supplier name, quoted lead time (weeks) |
 
-**The original data is confidential and is not included in this repository.** The `sample_data/` folder contains a synthetic dataset with the same structure, created so the code can be run and reviewed. Results from the sample data will not match the findings below.
+**The data is confidential and is not included in this repository.** The code is shared to show the analytical approach.
 
 ## Methodology
 
@@ -80,18 +80,18 @@ I recommended a **90th percentile (P90) lead time** for each supplier: the numbe
 ```
 ├── R/
 │   └── supplier_delivery_risk_analysis.R   Full analysis and Excel export
-├── sample_data/                            Synthetic data with the same structure as the original
-│   ├── Lead_Time.xlsx
-│   └── Supplier Order Date-Delivery Date.xlsx
 ├── .gitignore
 └── README.md
 ```
 
 ## How to Run
 
+The script requires the original company data, which is not included. To run it on data with the same structure:
+
 1. Install the R packages listed under Tools
-2. Run `R/supplier_delivery_risk_analysis.R` from the root of the repository
-3. The supplier summary workbook is saved to `outputs/supplier_delay_summary.xlsx`
+2. Place the two input files (`Lead_Time.xlsx` and `Supplier Order Date-Delivery Date.xlsx`) in a `data/` folder at the root of the repository
+3. Run `R/supplier_delivery_risk_analysis.R` from the root of the repository
+4. The supplier summary workbook is saved to `outputs/supplier_delay_summary.xlsx`
 
 ## Tools
 
